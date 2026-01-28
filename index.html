@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Weather Forecast</h1>
+      <p>Real-time weather information</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="weather-box" id="weatherBox">
+      <div class="temp" id="temp">--°C</div>
+      <div class="city" id="city">City</div>
+      <div class="desc" id="desc">Weather description</div>
+
+      <div class="details">
+        <div class="card">
+          <span id="humidity">--%</span>
+          <small>Humidity</small>
+        </div>
+        <div class="card">
+          <span id="wind">-- km/h</span>
+          <small>Wind Speed</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="error" id="error"></div>
+
+    <footer>
+      Built with HTML, CSS & JavaScript | API: OpenWeather
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
